@@ -22,7 +22,7 @@ defmodule CalgaryElixirWebsite.MixProject do
   defp deps do
     [
       {:phoenix_live_view, "~> 1.0"},
-      {:nimble_publisher, "~> 1.1"},
+      {:nimble_publisher, "~> 2.0"},
       {:makeup_elixir, "~> 1.0"},
       {:makeup_erlang, "~> 1.0"},
       {:tailwind, "~> 0.2", runtime: false}
